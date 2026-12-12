@@ -1,0 +1,49 @@
+{
+  "Tennis ball": {
+    "mode": "auto",
+    "h_lo": 4,
+    "h_hi": 38,
+    "s_lo": 167,
+    "s_hi": 255,
+    "v_lo": 108,
+    "v_hi": 255,
+    "min_area": 300,
+    "min_circ": 60,
+    "black_v": 80,
+    "need_black": 0,
+    "shape": "round"
+  },
+  "Football": {
+    "mode": "auto",
+    "h_lo": 0,
+    "h_hi": 179,
+    "s_lo": 0,
+    "s_hi": 46,
+    "v_lo": 225,
+    "v_hi": 255,
+    "min_area": 1008,
+    "min_circ": 70,
+    "black_v": 125,
+    "need_black": 1,
+    "shape": "round"
+  },
+  "Green box": {
+    "mode": "mask",
+    "h_lo": 75,
+    "h_hi": 100,
+    "s_lo": 49,
+    "s_hi": 255,
+    "v_lo": 165,
+    "v_hi": 255,
+    "min_area": 1500,
+    "min_circ": 0,
+    "black_v": 80,
+    "need_black": 0,
+    "shape": "rect"
+  },
+  "control": {
+    "gain": 0.0164,
+    "lead_ms": 80,
+    "exposure": 0
+  }
+}
