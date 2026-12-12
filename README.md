@@ -315,3 +315,13 @@ Kalman lead 80 ms, 640 × 480 frames.
   ~20 ms YOLO time per frame.
 * **Servo detach:** the firmware detaches the servos after 1 s idle; the keepalive
   re-sends the position, which can cause a small twitch.
+
+## 7. AI use declaration
+
+I used Claude, an AI assistant, during this project:
+
+- **Code:** helped write and debug parts of the Python code, fix errors (missing modules, the wrong camera opening, servos moving in the wrong direction) and improve detection of the football and the green box.
+- **README:** helped structure this README and format the measured results from my log files into tables.
+- **GitHub:** helped set up the repository and commits.
+
+My own work: I built and tested the pan-tilt rig, tuned the HSV mask values for each object, ran the tests and recorded the measurements, and recorded and edited the demo video.
