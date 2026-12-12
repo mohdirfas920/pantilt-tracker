@@ -1,0 +1,30 @@
+Football  (filter OFF)
+  frames 447   detected 49.7 %
+  centring error  mean 131.8 px   median 144.2 px   RMS 141.5 px
+  within 10% 0.9 %   within 20% 16.2 %
+  FPS mean 20.5   min 15.7   YOLO mean 43.6 ms
+Football  (filter ON)
+  frames 1001   detected 45.0 %
+  centring error  mean 127.5 px   median 119.2 px   RMS 141.7 px
+  within 10% 2.9 %   within 20% 10.0 %
+  FPS mean 19.2   min 15.6   YOLO mean 42.4 ms
+Green box  (filter OFF)
+  frames 1124   detected 43.7 %
+  centring error  mean 121.8 px   median 127.8 px   RMS 132.9 px
+  within 10% 2.2 %   within 20% 12.6 %
+  FPS mean 25.2   min 24.0   YOLO mean 6.5 ms
+Green box  (filter ON)
+  frames 578   detected 67.1 %
+  centring error  mean 125.4 px   median 127.2 px   RMS 135.1 px
+  within 10% 3.4 %   within 20% 7.7 %
+  FPS mean 25.6   min 24.4   YOLO mean 3.9 ms
+Tennis ball  (filter OFF)
+  frames 698   detected 52.7 %
+  centring error  mean 158.6 px   median 155.2 px   RMS 174.6 px
+  within 10% 4.1 %   within 20% 9.0 %
+  FPS mean 20.7   min 15.7   YOLO mean 37.9 ms
+Tennis ball  (filter ON)
+  frames 707   detected 30.1 %
+  centring error  mean 102.6 px   median 105.2 px   RMS 115.6 px
+  within 10% 9.4 %   within 20% 21.6 %
+  FPS mean 17.6   min 0.3   YOLO mean 58.0 ms

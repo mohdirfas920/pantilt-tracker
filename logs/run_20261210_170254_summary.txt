@@ -1,0 +1,15 @@
+Football  (filter ON)
+  frames 2996   detected 29.0 %
+  centring error  mean 125.2 px   median 125.0 px   RMS 144.4 px
+  within 10% 3.3 %   within 20% 26.7 %
+  FPS mean 12.1   min 6.4   YOLO mean 83.7 ms
+Green box  (filter ON)
+  frames 1220   detected 57.2 %
+  centring error  mean 122.5 px   median 116.6 px   RMS 133.2 px
+  within 10% 3.4 %   within 20% 8.3 %
+  FPS mean 24.5   min 15.5   YOLO mean 9.3 ms
+Tennis ball  (filter ON)
+  frames 1121   detected 47.9 %
+  centring error  mean 156.0 px   median 153.4 px   RMS 170.4 px
+  within 10% 1.1 %   within 20% 8.8 %
+  FPS mean 15.5   min 0.3   YOLO mean 61.9 ms
